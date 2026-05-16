@@ -3,7 +3,7 @@
 ## 1. Identificação do Projeto e do Autor
 
 - **Projeto:** Análise Exploratória de Dados (AED) — Sample Superstore
-- **Autor:** Rodrigo
+- **Autor:** Rodrigo Tomazi
 - **Curso:** Introdução ao Data Science (IP 20h A) — SCTEC / SENAI-SC
 - **Ciclo:** Carreira Tech — Ciclo 2
 - **Data de entrega:** 2026-05-16
